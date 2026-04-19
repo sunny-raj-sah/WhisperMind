@@ -231,7 +231,7 @@ export default function App() {
       <header className={styles.header}>
         <div className={styles.logo}>
           <span className={styles.logoMark} />
-          <span>TwinMind</span>
+          <span>WhisperMind </span>
           <span className={styles.logoBadge}>Copilot</span>
         </div>
         <div className={styles.headerRight}>
