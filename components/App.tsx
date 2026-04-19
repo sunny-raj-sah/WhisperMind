@@ -218,7 +218,7 @@ export default function App() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `twinmind-session-${Date.now()}.json`;
+    a.download = `WhisperMind-session-${Date.now()}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };

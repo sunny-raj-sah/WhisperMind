@@ -16,8 +16,8 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TwinMind Copilot",
-  description: "Live AI meeting assistant",
+  title: "WhisperMind Copilot",
+  description: "The AI that thinks while you talk.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
